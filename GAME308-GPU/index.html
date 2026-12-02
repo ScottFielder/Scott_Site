@@ -98,37 +98,23 @@
      Extra: Remove the peter panning and shadow acne for shadows<br/>
      Extra: Create a depth buffer for picking to include occlusion. 
     </p>
-     <!--   
-    <p>
-        I guessed by the response I got from many of you on Tues is that you may not be ready for me to cut to loose on Vulkan code.
-        So maybe I'll just write out the rough TODO list.  <br/><br/>
-        1. Create the glsl and SPIRV files for the new pipelines - I think we have covered that. <br/>
-        2. VkPushConstantRange range = {};<br/>
-        &nbsp; range.stageFlags = VK_SHADER_STAGE_FRAGMENT_BIT | VK_SHADER_STAGE_VERTEX_BIT; /// Send the push to both stages<br/>
 
-        3. Create an offscreen image:<br/>
-        &nbsp; a. Create an image. (VkImage) <br/>
-        &nbsp; b. Create a view of the image. (VkImageView) <br/>
-        &nbsp; c. Create a frame buffer. (VkFrameBuffer) <br/>
-        &nbsp; d. Create a render pass. (VkRenderPass) <br/>
-        &nbsp; e. Create a command buffer. probably need to make a command pool as well. (CommandBufferData) <br/>
-        &nbsp; f. Create a new d   escriptor set <br/>
-        &nbsp; g. Create a new pipeline. <br/>
-    </p>
 
-         <H2>Assignment 4:(24/30)</H2><br/>
- Whatever you did in Assignment3 the other or a skybox <br/> 
-        Or build a skybox, or use the compute shaders to handle collisions or something<br/>
    
+         <H2>Assignment 4:(max 30)</H2><br/>
+        Whatever you did in Assignment3 the shadows or color picker, do the other. Max (30%)<br/>
+        If your do a skybox another possible 30%<br/>
 
+        If you are just too tired to dig deep, I'll give you 20% if you can fix the resize window issue.<br/>
+        When the window gets resized, the image and framebuffer need to be reset. 
+        For the full 20% show me that the pipeline doesn't need to be rebuilt but what does that mean?        
  </p>
  <!--
      &nbsp; a. Fill out a VkImageCreateInfo form, be sure to set the uasge field to be VK_IMAGE_USAGE_COLOR_ATTACHMENT_BIT | VK_IMAGE_USAGE_TRANSFER_SRC_BIT<br/>
 &nbsp; b. Fill out a VkImageViewCreateInfo form <br/>
 &nbsp; c. Call vkCreateRenderPass <br/> 
 &nbsp; d. Fill out a VkFramebufferCreateInfo form <br/>
-&nbsp; e. Call vkCreateFramebuffer<br/>
-    
+&nbsp; e. Call vkCreateFramebuffer<br/>  
      -->
 <br/><br/>
     
